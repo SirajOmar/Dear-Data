@@ -9,11 +9,15 @@ The project directory is structured as follows:
 ```text
 ├── README.md                  # Project overview and documentation
 ├── .gitattributes             # Repository tracking configuration
-└── Draft/                     # Core project execution directory
-    ├── Draft.pde              # Processing Java foundation script
-    └── data/                  # Project data folder containing tracking logs and color rules
-        └── Genre_mapping.txt  # Genre mapping color profiles
-        └── profile.txt        # Dataset glossary
+├── Dear Data collection.docx        # Original qualitative & quantitative tracking log
+└── FinalSketch/                     # Core Processing execution directory
+    ├── FinalSketch.pde              # Main sketch setup, draw loop, and CSV ingestion
+    ├── WeekStrip.pde                # Class 1: Groups items into 9 weekly film-strip rows
+    ├── MediaItem.pde                # Class 2: Stores and renders each individual movie/episode
+    └── data/                        # Native Processing asset directory
+        └── media_logs.csv           # Cleaned 106-row dataset (82 TV episodes, 24 films)
+        └── Genre_mapping.txt        # Genre mapping color profiles
+        └── profile.txt              # Dataset glossary
 ```
  **Dataset:** The complete data entries are compiled inside the repository file 
 
