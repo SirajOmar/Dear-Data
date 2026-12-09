@@ -1,0 +1,7 @@
+# DEAR DATA: FILM & TV DATA PROFILE
+
+- Total Tracking Period: 63 days
+- Total Media Entries Logged: 106
+- Total Movies Watched: 24
+- Total TV Episodes Watched: 82
+- Format: Master logs compiled in formatted tables inside 'DearData_Collection.docx'
